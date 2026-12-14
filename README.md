@@ -1,6 +1,6 @@
 <p align="center">
-<img src="assets/graph.svg" width="35%" alt="Graph animation"/>
-<img src="assets/profile-v2.svg" width="63%" alt="Khathir R V profile"/>
+<img src="assets/graph-v2.svg" width="35%" alt="Graph animation"/>
+<img src="assets/profile-v3.svg" width="63%" alt="Khathir R V profile"/>
 </p>
 
 <p align="center">
