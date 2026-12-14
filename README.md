@@ -11,10 +11,6 @@
 <img src="https://komarev.com/ghpvc/?username=khxthr&style=for-the-badge&color=blueviolet" alt="Profile views"/>
 </p>
 
-<p align="center">
-<a href="https://leetcode.com/u/Khathirxrv/"><img src="https://leetcard.jacoblin.cool/Khathirxrv?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats for Khathirxrv"/></a>
-</p>
-
 ---
 
 ### 🚀 Featured projects
