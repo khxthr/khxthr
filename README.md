@@ -1,9 +1,10 @@
 <p align="center">
 <img src="assets/graph.svg" width="35%" alt="Graph animation"/>
-<img src="assets/profile.svg" width="63%" alt="Khathir R V profile"/>
+<img src="assets/profile-v2.svg" width="63%" alt="Khathir R V profile"/>
 </p>
 
 <p align="center">
+<a href="https://khxthr.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-D4FF3A?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
 <a href="mailto:khathir9519@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://www.linkedin.com/in/khathir-r-v-8b8a35325"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <img src="https://komarev.com/ghpvc/?username=khxthr&style=for-the-badge&color=blueviolet" alt="Profile views"/>
