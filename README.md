@@ -1,20 +1,13 @@
-<h1 align="center">Hi, I'm Khathir 👋</h1>
 <p align="center">
-  <b>B.Tech CSE @ SRM Institute of Science and Technology, Chennai (2028)</b><br/>
-  I build AI/ML systems and the full-stack apps around them: graph neural networks, computer vision, and clean web tools.
+<img src="assets/graph.svg" width="35%" alt="Graph animation"/>
+<img src="assets/profile.svg" width="63%" alt="Khathir R V profile"/>
 </p>
 
 <p align="center">
-  <a href="mailto:khathir9519@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=khxthr&style=for-the-badge&color=blueviolet" alt="Profile views"/>
+<a href="mailto:khathir9519@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/khathir-r-v-8b8a35325"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<img src="https://komarev.com/ghpvc/?username=khxthr&style=for-the-badge&color=blueviolet" alt="Profile views"/>
 </p>
-
----
-
-### 🔭 Right now
-- 📄 Writing a research paper (UROP, SRM) on **UPI payment-fraud detection with a Hybrid Graph Attention Network**
-- 🌱 Learning **Java** and **Angular**
-- 🤝 Open to internships and collaborations in AI/ML and full-stack development
 
 ---
 
